@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan Rosyid & Eva</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #f9f7f2; /* Krem Lembut */
+            --primary-color: #8b5a2b; /* Cokelat Rustik */
+            --text-color: #4a4a4a;
+            --accent-color: #6b8e23; /* Hijau Daun */
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            text-align: center;
+        }
+
+        .container {
+            padding: 50px 20px;
+            max-width: 600px;
+            margin: auto;
+            border: 1px solid #eee;
+            background: white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        h1, h2 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary-color);
+        }
+
+        .hero {
+            padding: 100px 20px;
+            background: linear-gradient(rgba(249, 247, 242, 0.8), rgba(249, 247, 242, 0.8)), 
+                        url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80'); /* Foto Background Rustik */
+            background-size: cover;
+            background-position: center;
+        }
+
+        .names {
+            font-size: 2.5em;
+            margin: 20px 0;
+            font-style: italic;
+        }
+
+        .date {
+            letter-spacing: 3px;
+            font-weight: bold;
+            border-top: 1px solid var(--primary-color);
+            border-bottom: 1px solid var(--primary-color);
+            padding: 10px 0;
+            display: inline-block;
+        }
+
+        .section {
+            margin: 50px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: var(--accent-color);
+        }
+
+        footer {
+            font-size: 0.8em;
+            margin-top: 50px;
+            padding-bottom: 20px;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+        <p>THE WEDDING OF</p>
+        <div class="names">Rosyid & Eva</div>
+        <div class="date">09 MEI 2026</div>
+    </div>
+
+    <div class="container">
+        <div class="section">
+            <h2>Mempelai</h2>
+            <p><strong>Rosyid</strong></p>
+            <p>&</p>
+            <p><strong>Eva</strong></p>
+        </div>
+
+        <hr style="width: 50%; border: 0.5px solid #eee;">
+
+        <div class="section">
+            <h2>Waktu & Tempat</h2>
+            <p>📅 Sabtu, 09 Mei 2026</p>
+            <p>🕘 09:00 WIB - Selesai</p>
+            <p>📍 <strong>Kp. Leuwi Jambe RT 002/003</strong><br>
+               Desa Kadumanggu</p>
+            
+            <a href="https://www.google.com/maps/search/Kp+Leuwi+Jambe+Kadumanggu" target="_blank" class="btn">Lihat Lokasi Maps</a>
+        </div>
+
+        <div class="section">
+            <h2>Konfirmasi Kehadiran</h2>
+            <p>Mohon doa restu Anda adalah hal paling berharga bagi kami.</p>
+            <a href="https://wa.me/628123456789?text=Halo%20Rosyid%20&%20Eva,%20saya%20akan%20datang!" target="_blank" class="btn" style="background-color: #25d366;">Konfirmasi via WhatsApp</a>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 Rosyid & Eva Wedding Invitation
+    </footer>
+
+</body>
+</html>
